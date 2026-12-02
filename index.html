@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>My Personal Dashboard</h1>
+
+  <!-- the profile card -->
+  <div class="card">
+    <h2 id="nameText">Ethan Chhour</h2>
+    <p id="roleText">Student</p>
+  </div>
+
+  <!-- the update form -->
+  <div class="card">
+    <h3>Update Profile</h3>
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <input type="text" id="roleInput" placeholder="Enter your role">
+    <button onclick="updateProfile()">Update</button>
+    <p id="message"></p>
+  </div>
+
+  <!-- this list gets filled from the api -->
+  <div class="card">
+    <h3>People (from API)</h3>
+    <ul id="userList"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
